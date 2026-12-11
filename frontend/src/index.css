@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body {
+    margin: 0;
+    overflow-x: hidden;
+    width: 100%;
+    background: #1C1D20;
+    color-scheme: dark;
+    font-family: "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-text-size-adjust: 100%;
+    color: #F2F3F5;
+    overscroll-behavior-y: none;
+}
+body {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.025'/%3E%3C/svg%3E");
+}
+::selection { background: #2F4A3C; color: #F2F3F5; }
+.tabular-nums { font-variant-numeric: tabular-nums; }
+button { touch-action: manipulation; }
+input[type="date"] { -webkit-appearance: none; appearance: none; min-height: 40px; }
+
+@layer base {
+    :root {
+        --background: 225 7% 12%;
+        --foreground: 220 14% 96%;
+        --card: 220 8% 15%;
+        --card-foreground: 220 14% 96%;
+        --popover: 220 8% 15%;
+        --popover-foreground: 220 14% 96%;
+        --primary: 220 14% 96%;
+        --primary-foreground: 225 7% 12%;
+        --secondary: 220 9% 18%;
+        --secondary-foreground: 220 14% 96%;
+        --muted: 220 9% 18%;
+        --muted-foreground: 218 11% 65%;
+        --accent: 220 9% 18%;
+        --accent-foreground: 220 14% 96%;
+        --destructive: 8 72% 67%;
+        --destructive-foreground: 225 7% 12%;
+        --border: 220 9% 20%;
+        --input: 220 9% 26%;
+        --ring: 220 14% 96%;
+        --radius: 1rem;
+    }
+}
+
+@layer base {
+    * {
+        @apply border-border;
+    }
+}
+
+@layer base {
+    [data-debug-wrapper="true"] {
+        display: contents !important;
+    }
+
+    [data-debug-wrapper="true"] > * {
+        margin-left: inherit;
+        margin-right: inherit;
+        margin-top: inherit;
+        margin-bottom: inherit;
+        padding-left: inherit;
+        padding-right: inherit;
+        padding-top: inherit;
+        padding-bottom: inherit;
+        column-gap: inherit;
+        row-gap: inherit;
+        gap: inherit;
+        border-left-width: inherit;
+        border-right-width: inherit;
+        border-top-width: inherit;
+        border-bottom-width: inherit;
+        border-left-style: inherit;
+        border-right-style: inherit;
+        border-top-style: inherit;
+        border-bottom-style: inherit;
+        border-left-color: inherit;
+        border-right-color: inherit;
+        border-top-color: inherit;
+        border-bottom-color: inherit;
+    }
+}
